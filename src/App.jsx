@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import reactLogo from './assets/icon.jpg';
+import viteLogo from './assets/icon2.jpg';
+
 import './App.css'
 
 function App() {
@@ -16,7 +17,8 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
-      <h1>Vite + React</h1>
+      <h1>Rishabh Mukherjee</h1>
+      <h2>2500030706</h2>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
